@@ -7,7 +7,7 @@ export default function SearchBox({updateInfo}){
     let [error,seterror]=useState(false);
     
     let apiUrl="https://api.openweathermap.org/data/2.5/weather"
-    let API_KEY="bbfea51b03b35a5b6ea1538295494d4a";
+    let API_KEY=import.meta.env.VITE_WEATHER_API_KEY;
 
     let getWeatherInfo=async()=>{
         try{
